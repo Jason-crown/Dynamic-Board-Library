@@ -87,7 +87,11 @@ typedef struct {
     int count;
 } PlayerList;
 
-void createBoard(int width, int height);
+#define EMPTY_CELL '.'
+
+Board *createBoard(int width, int height);
+bool setCell(Board *board, int row, int col, char value);
 void printBoard(Board *board);
+void freeBoard(Board *board);
 
 #endif

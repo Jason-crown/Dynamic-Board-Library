@@ -1,0 +1,7 @@
+# Build output
+*.o
+Dbl
+Dbl.exe
+
+# Editor settings
+.vscode/
